@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3er049/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 朱跋上醫醇賸義四卷從重藥輕投辨起至産後三沖止計二十四門共出自制方每門少則三四道多者至二十道共得一百九十六方新增有方無論者八道未算在內先生日鮮暇晷晚年抽閒成此賸義並無名利之心不過自抒心得為後學舉隅示範而已祖怡所注學識有限自愧不克儘量發揮深願後之讀者從條文中求得辨證的原理從方法中求得用藥的原則從相對的比較相反的比較中求得中醫藥學理的正確觀點好學虛心不斷努力庶不負先生鄭重叮嚀之一片苦心爾通家後學朱祖怡敬跋
+  hash: sha256:e2e5bbce794fc853726a9f06fec288bdc45870edcbee1f15e5bd89a64d1201d1
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3er049_jc_000-d7.h1s1}
+metadata:
+  title: 校注醫醇賸義
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er049.xml
+hash: sha256:7164cd3e8502c28ec7799799c9bfeccc5bfc706aae2fb57355ce490daa31befb

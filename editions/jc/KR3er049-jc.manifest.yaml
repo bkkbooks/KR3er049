@@ -1,0 +1,1424 @@
+canonical_identifier: bkk:krp/KR3er049/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3er049/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 校注醫醇賸義
+  identifiers:
+    krp: KR3er049
+  tags:
+    kr-categories: KR3er
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er049.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3er049_000-jc.yaml, hash: 'sha256:ae1379d37092dbabe006e64b6dbdea6bddb5c3b38be8a5b07e256935551318c9'}
+  - {seq: 1, filename: KR3er049_001-jc.yaml, hash: 'sha256:6cfb0c34496022bae7370354bfe1c34c5e959a09c17d26288221d2db24e3898a'}
+  - {seq: 2, filename: KR3er049_002-jc.yaml, hash: 'sha256:f5cfc4242eee73ade40db47511713693716488c32af4437e380eb1416e1c108a'}
+  - {seq: 3, filename: KR3er049_003-jc.yaml, hash: 'sha256:deb210662f2723bd525499e54b2c03f3c4c2315877114d1f203ebf4b2a9591ab'}
+  - {seq: 4, filename: KR3er049_004-jc.yaml, hash: 'sha256:ed3fc701ecbbbae8c584a6606b4d53975101b4edc142d77a746a89775c2394b1'}
+  - {seq: 0, filename: KR3er049_000-jc.yaml, hash: 'sha256:9df4f7c4b0925346bbe1a1031357a6668192ce10e01e13fde05708a3486ea27e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3er049_000-jc.markers.yaml, hash: 'sha256:32980c23f1211c1d14a58e0fb18095383b9df5fd238e6077dd004de2617e78b1'}
+  - {seq: 1, role: markers, filename: assets/KR3er049_001-jc.markers.yaml, hash: 'sha256:701a2d1ec6e282009d0e952715f27f1a1218f4709426692901549338eea91d80'}
+  - {seq: 2, role: markers, filename: assets/KR3er049_002-jc.markers.yaml, hash: 'sha256:ad92d1f6d53f62f2b4abbb613e742ee950ed5bb60172b1522c4d7458d2f466c7'}
+  - {seq: 3, role: markers, filename: assets/KR3er049_003-jc.markers.yaml, hash: 'sha256:0e676f79d3e4ed35c00d457c4dac79de09f3d21c9bdcc5a98b4df2a6123a91e5'}
+  - {seq: 4, role: markers, filename: assets/KR3er049_004-jc.markers.yaml, hash: 'sha256:cad248a43738e9e055e5ce6886716789bcc9bb63fa498206e6b3e8dc791a6e27'}
+  - {seq: 0, role: markers, filename: assets/KR3er049_000-jc.markers.yaml, hash: 'sha256:32980c23f1211c1d14a58e0fb18095383b9df5fd238e6077dd004de2617e78b1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3er049_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 595
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 13503
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 2815
+  label: 脈法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d3
+    span:
+    - body
+    - 2815
+    - 3023
+  label: 察舌要言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d4
+    span:
+    - body
+    - 3023
+    - 3404
+  label: 四家異同
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d5
+    span:
+    - body
+    - 3404
+    - 3660
+  label: 重藥輕投辯
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d6
+    span:
+    - body
+    - 3660
+    - 4241
+  label: 同病各發
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d7
+    span:
+    - body
+    - 4241
+    - 7976
+  label: 中風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d4
+    span:
+    - body
+    - 4964
+    - 5047
+  label: 中絡
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d5
+    span:
+    - body
+    - 5047
+    - 5145
+  label: 中經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d6
+    span:
+    - body
+    - 5145
+    - 5226
+  label: 中腑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d7
+    span:
+    - body
+    - 5226
+    - 5428
+  label: 中臟
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d8
+    span:
+    - body
+    - 5428
+    - 5538
+  label: 口眼喎斜
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d9
+    span:
+    - body
+    - 5538
+    - 5726
+  label: 半身不遂
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7d10
+    span:
+    - body
+    - 5726
+    - 7976
+  label: 中風僵臥
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7.d10d8
+    span:
+    - body
+    - 5831
+    - 5926
+  label: 附肝風
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7.d10d9
+    span:
+    - body
+    - 5926
+    - 6007
+  label: 附腎風
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d7.d10d10
+    span:
+    - body
+    - 6007
+    - 7976
+  label: 附中風門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d8
+    span:
+    - body
+    - 7976
+    - 10120
+  label: 中寒
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d8d4
+    span:
+    - body
+    - 8421
+    - 8664
+  label: 真心痛
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d8d5
+    span:
+    - body
+    - 8664
+    - 8816
+  label: 厥心痛
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d8d6
+    span:
+    - body
+    - 8816
+    - 8969
+  label: 直中少陰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d8d7
+    span:
+    - body
+    - 8969
+    - 10120
+  label: 直中厥陰
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d8.d7d10
+    span:
+    - body
+    - 9221
+    - 10120
+  label: 附中寒門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3d9
+    span:
+    - body
+    - 10120
+    - 13503
+  label: 暑熱濕
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d4
+    span:
+    - body
+    - 10543
+    - 10652
+  label: 剛痙
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d5
+    span:
+    - body
+    - 10652
+    - 10766
+  label: 柔痙
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d6
+    span:
+    - body
+    - 10766
+    - 10837
+  label: 傷暑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d7
+    span:
+    - body
+    - 10837
+    - 10908
+  label: 中暑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d8
+    span:
+    - body
+    - 10908
+    - 11011
+  label: 傷熱
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d9
+    span:
+    - body
+    - 11011
+    - 11093
+  label: 傷濕
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d10
+    span:
+    - body
+    - 11093
+    - 11167
+  label: 嘔吐
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d11
+    span:
+    - body
+    - 11167
+    - 11254
+  label: 泄瀉
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d12
+    span:
+    - body
+    - 11254
+    - 11343
+  label: 霍亂轉筋
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d13
+    span:
+    - body
+    - 11343
+    - 11420
+  label: 發黃
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9d14
+    span:
+    - body
+    - 11420
+    - 13503
+  label: 淋濁
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3er049_jc_001-d3.d9.d14d12
+    span:
+    - body
+    - 11568
+    - 13503
+  label: 附三氣門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 17046
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d2
+    span:
+    - body
+    - 2
+    - 3367
+  label: 秋燥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d4
+    span:
+    - body
+    - 407
+    - 687
+  label: 肺燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d5
+    span:
+    - body
+    - 687
+    - 1112
+  label: 心燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d6
+    span:
+    - body
+    - 1112
+    - 1422
+  label: 肝燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d7
+    span:
+    - body
+    - 1422
+    - 1618
+  label: 脾燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d8
+    span:
+    - body
+    - 1618
+    - 1976
+  label: 腎燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d9
+    span:
+    - body
+    - 1976
+    - 2184
+  label: 胃燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d10
+    span:
+    - body
+    - 2184
+    - 2384
+  label: 小腸燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2d11
+    span:
+    - body
+    - 2384
+    - 3367
+  label: 大腸燥
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d2.d11d12
+    span:
+    - body
+    - 2652
+    - 3367
+  label: 附秋燥門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d3
+    span:
+    - body
+    - 3367
+    - 8857
+  label: 火
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d4
+    span:
+    - body
+    - 3741
+    - 3937
+  label: 肺火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d5
+    span:
+    - body
+    - 3937
+    - 4385
+  label: 心火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d6
+    span:
+    - body
+    - 4385
+    - 4566
+  label: 肝膽火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d7
+    span:
+    - body
+    - 4566
+    - 4717
+  label: 脾火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d8
+    span:
+    - body
+    - 4717
+    - 5103
+  label: 腎火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d9
+    span:
+    - body
+    - 5103
+    - 5305
+  label: 胃火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d10
+    span:
+    - body
+    - 5305
+    - 5474
+  label: 小腸火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d11
+    span:
+    - body
+    - 5474
+    - 5647
+  label: 大腸火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d12
+    span:
+    - body
+    - 5647
+    - 5823
+  label: 風火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d13
+    span:
+    - body
+    - 5823
+    - 5955
+  label: 濕火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d14
+    span:
+    - body
+    - 5955
+    - 6226
+  label: 痰火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d15
+    span:
+    - body
+    - 6226
+    - 6426
+  label: 實火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d16
+    span:
+    - body
+    - 6426
+    - 6691
+  label: 虛火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d17
+    span:
+    - body
+    - 6691
+    - 6908
+  label: 燥火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d18
+    span:
+    - body
+    - 6908
+    - 7106
+  label: 鬱火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d19
+    span:
+    - body
+    - 7106
+    - 7279
+  label: 邪火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3d20
+    span:
+    - body
+    - 7279
+    - 8857
+  label: 毒火
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d3.d20d8
+    span:
+    - body
+    - 7356
+    - 8857
+  label: 附火症門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d4
+    span:
+    - body
+    - 8857
+    - 14160
+  label: 勞傷
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d4
+    span:
+    - body
+    - 9632
+    - 9830
+  label: 心勞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d5
+    span:
+    - body
+    - 9830
+    - 10003
+  label: 肺勞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d6
+    span:
+    - body
+    - 10003
+    - 10195
+  label: 肝勞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d7
+    span:
+    - body
+    - 10195
+    - 10378
+  label: 脾勞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d8
+    span:
+    - body
+    - 10378
+    - 10685
+  label: 腎勞
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d9
+    span:
+    - body
+    - 10685
+    - 11224
+  label: 虛勞最重脾腎論
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d10
+    span:
+    - body
+    - 11224
+    - 11461
+  label: 喜傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d11
+    span:
+    - body
+    - 11461
+    - 11639
+  label: 怒傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d12
+    span:
+    - body
+    - 11639
+    - 11781
+  label: 憂傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d13
+    span:
+    - body
+    - 11781
+    - 11974
+  label: 思傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d14
+    span:
+    - body
+    - 11974
+    - 12090
+  label: 悲傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d15
+    span:
+    - body
+    - 12090
+    - 12254
+  label: 恐傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4d16
+    span:
+    - body
+    - 12254
+    - 14160
+  label: 驚傷
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d4.d16d10
+    span:
+    - body
+    - 12393
+    - 14160
+  label: 附虛勞門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d5
+    span:
+    - body
+    - 14160
+    - 14477
+  label: 腦漏
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d6
+    span:
+    - body
+    - 14477
+    - 14777
+  label: 鼻衄
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d7
+    span:
+    - body
+    - 14777
+    - 15087
+  label: 齒牙出血
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4d8
+    span:
+    - body
+    - 15087
+    - 17046
+  label: 關格
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d8d36
+    span:
+    - body
+    - 16485
+    - 16770
+  label: 附關格門諸方
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3er049_jc_002-d4.d8d37
+    span:
+    - body
+    - 16770
+    - 17046
+  label: 附云歧子九方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 11777
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 3168
+  label: 咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d2d88
+    span:
+    - body
+    - 1304
+    - 3168
+  label: 五臟傳腑之咳
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d2.d88d40
+    span:
+    - body
+    - 2115
+    - 3168
+  label: 附咳嗽門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5d3
+    span:
+    - body
+    - 3168
+    - 5515
+  label: 痰飲
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3d4
+    span:
+    - body
+    - 3517
+    - 3688
+  label: 痰飲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3d5
+    span:
+    - body
+    - 3688
+    - 3840
+  label: 懸飲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3d6
+    span:
+    - body
+    - 3840
+    - 3958
+  label: 溢飲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3d7
+    span:
+    - body
+    - 3958
+    - 4085
+  label: 支飲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3d8
+    span:
+    - body
+    - 4085
+    - 4224
+  label: 留飲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3d9
+    span:
+    - body
+    - 4224
+    - 5515
+  label: 伏飲
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d3.d9d10
+    span:
+    - body
+    - 4455
+    - 5515
+  label: 附痰飲門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5d4
+    span:
+    - body
+    - 5515
+    - 6670
+  label: 結胸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5d5
+    span:
+    - body
+    - 6670
+    - 8901
+  label: 痎瘧
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d5d52
+    span:
+    - body
+    - 7869
+    - 8901
+  label: 附瘧症門諸方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5d6
+    span:
+    - body
+    - 8901
+    - 10581
+  label: 黃癉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d6d4
+    span:
+    - body
+    - 9064
+    - 9154
+  label: 陽黃
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d6d5
+    span:
+    - body
+    - 9154
+    - 9228
+  label: 陰黃
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d6d6
+    span:
+    - body
+    - 9228
+    - 9357
+  label: 谷癉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d6d7
+    span:
+    - body
+    - 9357
+    - 9458
+  label: 酒癉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d6d8
+    span:
+    - body
+    - 9458
+    - 10581
+  label: 女勞癉
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d6.d8d8
+    span:
+    - body
+    - 9612
+    - 10581
+  label: 附黃癉門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5d7
+    span:
+    - body
+    - 10581
+    - 11777
+  label: 三消
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3er049_jc_003-d5.d7d20
+    span:
+    - body
+    - 10976
+    - 11777
+  label: 附消渴門諸方
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 15563
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6d2
+    span:
+    - body
+    - 2
+    - 1019
+  label: 痿
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6d3
+    span:
+    - body
+    - 1019
+    - 4996
+  label: 痹
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d3d88
+    span:
+    - body
+    - 3872
+    - 4996
+  label: 附痹症門諸方
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6d4
+    span:
+    - body
+    - 4996
+    - 9836
+  label: 脹
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d4d94
+    span:
+    - body
+    - 7497
+    - 7800
+  label: 水脹
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d4d95
+    span:
+    - body
+    - 7800
+    - 8079
+  label: 膚脹
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d4d96
+    span:
+    - body
+    - 8079
+    - 9836
+  label: 鼓脹
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d4.d96d12
+    span:
+    - body
+    - 8393
+    - 9836
+  label: 附腫脹門諸方
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6d5
+    span:
+    - body
+    - 9836
+    - 11965
+  label: 下痢
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d5d64
+    span:
+    - body
+    - 11025
+    - 11965
+  label: 附下痢門諸方
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6d6
+    span:
+    - body
+    - 11965
+    - 15265
+  label: 諸痛
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d4
+    span:
+    - body
+    - 12071
+    - 12634
+  label: 頭痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d5
+    span:
+    - body
+    - 12634
+    - 13007
+  label: 眼痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d6
+    span:
+    - body
+    - 13007
+    - 13289
+  label: 齒痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d7
+    span:
+    - body
+    - 13289
+    - 13593
+  label: 舌痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d8
+    span:
+    - body
+    - 13593
+    - 13745
+  label: 肺氣脹痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d9
+    span:
+    - body
+    - 13745
+    - 13883
+  label: 心氣厥痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d10
+    span:
+    - body
+    - 13883
+    - 14062
+  label: 肝氣作痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d11
+    span:
+    - body
+    - 14062
+    - 14413
+  label: 肝虛作痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d12
+    span:
+    - body
+    - 14413
+    - 14567
+  label: 脾濕脹痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d13
+    span:
+    - body
+    - 14567
+    - 14713
+  label: 腎氣厥痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d14
+    span:
+    - body
+    - 14713
+    - 14875
+  label: 胃虛作痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d15
+    span:
+    - body
+    - 14875
+    - 15136
+  label: 胃寒作痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6.d6d16
+    span:
+    - body
+    - 15136
+    - 15265
+  label: 胃中蟲痛
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3er049_jc_004-d6d7
+    span:
+    - body
+    - 15265
+    - 15563
+  label: 三沖
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3er049_jc_000-d7.h1s1
+    span:
+    - body
+    - 0
+    - 201
+  label: 朱跋
+  type: section
+  level: 1
+hash: sha256:992d117634798e9499ff397eabed5620e3864b0eb8b0afd0e8f3862c4889acb7
